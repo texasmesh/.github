@@ -91,7 +91,7 @@ PR or open an issue.
 
 - Secrets of any kind: API keys, tokens, channel secrets, private keys.
 - Real people's data: node names, positions, message text, or callsigns
-  copied from a live mesh. In examples and tests, use `K5KTF` as the callsign
+  copied from a live mesh. In examples and tests, use `N0CALL` as the callsign
   and made-up node names.
 - Generated files the build makes for you, unless the repository says to
   commit them (some commit `ui/about.json`; CI warns when it is stale).

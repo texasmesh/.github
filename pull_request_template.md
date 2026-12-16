@@ -19,5 +19,5 @@
 - [ ] Anything that sends packets is limited, and a test shows the limit holds
 - [ ] Follows our standards (GUIDE.md, and the repo's CONTRACT.md and DESIGN.md where it has them); anything new leaving the repeater is in ATTRIBUTION.md
 - [ ] Docs updated, and a CHANGELOG entry under `## Unreleased` if the repo has a CHANGELOG (with an Upgrade note if updating changes anything)
-- [ ] No secrets, keys or real people's mesh data; examples use `K5KTF`
+- [ ] No secrets, keys or real people's mesh data; examples use `N0CALL`
 - [ ] I've read the whole diff and can answer questions about it

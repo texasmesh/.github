@@ -32,7 +32,7 @@ body:
       label: What happened
       description: What you did, and what the plugin did.
       placeholder: |
-        K5KTF sent `!wx Austin` on #bot. The bot replied twice.
+        N0CALL sent `!wx Austin` on #bot. The bot replied twice.
     validations:
       required: true
   - type: textarea
