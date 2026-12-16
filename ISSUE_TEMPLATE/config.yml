@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/texasmesh/.github/blob/main/SECURITY.md
+    about: Please report security problems privately, not in a public issue.
+  - name: List or update a plugin in the catalogue
+    url: https://github.com/texasmesh/opencatalog#listing-a-plugin
+    about: Catalogue changes are pull requests to texasmesh/opencatalog.
+  - name: Install guide and docs
+    url: https://openbot.party/plugins/
+    about: How to install each plugin, and its guide.

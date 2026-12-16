@@ -1,0 +1,65 @@
+name: Bug report
+description: Something doesn't work the way the docs say it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please remove secrets, private keys and other
+        people's data (node names, positions, messages) from anything you paste.
+        Security problems go to the repository's **Security** tab instead.
+  - type: input
+    id: plugin_version
+    attributes:
+      label: Version
+      description: The plugin's version, from openHop's Plugins page or the plugin's About page. For meshkit or the catalogue, the commit or "main".
+      placeholder: "2.16.1"
+    validations:
+      required: true
+  - type: input
+    id: openhop_version
+    attributes:
+      label: openHop version
+      description: Leave blank if it isn't about a plugin running on a repeater.
+  - type: input
+    id: hardware
+    attributes:
+      label: Repeater hardware and radio firmware
+      placeholder: "Raspberry Pi 4 with a LoRa HAT"
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: What happened
+      description: What you did, and what the plugin did.
+      placeholder: |
+        K5KTF sent `!wx Austin` on #bot. The bot replied twice.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The settings you changed from the defaults help most.
+      placeholder: |
+        1. Turn on `!wx` for #bot.
+        2. ...
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: From openHop's log around the time it happened. Pasted as text, not a screenshot.
+      render: text
+  - type: dropdown
+    id: regression
+    attributes:
+      label: Did this work in an earlier version?
+      options:
+        - "Don't know"
+        - "No, it never worked"
+        - "Yes (say which version in What happened)"
